@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3.1",
-  "apk": "omivoice-3.apk",
-  "sha256": "d88f2f05e9ed295e0b3ccd9aa0a0cb4baf676c22c3dc21cd7b8f9c10bfc555dc",
-  "notes": "First public build: self-update, Token Factory transcription, voice commands, agent with approvals"
+  "versionCode": 4,
+  "versionName": "0.3.2",
+  "apk": "omivoice-4.apk",
+  "sha256": "12eea1373b2504ec07d4acb4e64c35670bd11db315b90763c231941c87b6d421",
+  "notes": "Native Voice: new name, Pill N icon and Native design (orb, waveform, composer, segmented nav)"
 }
