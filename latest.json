@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "0.3.1",
+  "apk": "omivoice-3.apk",
+  "sha256": "d88f2f05e9ed295e0b3ccd9aa0a0cb4baf676c22c3dc21cd7b8f9c10bfc555dc",
+  "notes": "First public build: self-update, Token Factory transcription, voice commands, agent with approvals"
+}
