@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.3.3",
-  "apk": "omivoice-5.apk",
-  "sha256": "b7c42903770c89db8cd84248dc4efbf3f15626ed4dd028cb1738ad8d18146d2d",
-  "notes": "Accounts (sign in, devices, export, delete), streaming replies, Follow-up screen, live transcript, speaker and recap improvements"
+  "versionCode": 6,
+  "versionName": "0.3.4",
+  "apk": "omivoice-6.apk",
+  "sha256": "1fc947e05ab563f46755ce5cd85182d6166decee5d663bf5ad8aaf53170912b5",
+  "notes": "Tasks tab label fix; accounts, follow-up and streaming replies from 0.3.3"
 }

@@ -1,5 +1,5 @@
 # Native Voice builds
 
-Latest: **0.3.3** (build 5). Download [omivoice-5.apk](omivoice-5.apk) once; after that the app updates itself.
+Latest: **0.3.4** (build 6). Download [omivoice-6.apk](omivoice-6.apk) once; after that the app updates itself.
 
-Accounts (sign in, devices, export, delete), streaming replies, Follow-up screen, live transcript, speaker and recap improvements
+Tasks tab label fix; accounts, follow-up and streaming replies from 0.3.3
