@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.3.6",
-  "apk": "omivoice-8.apk",
-  "sha256": "9513dc0333fd592a418f82dda76decb4450e610b557bff4d171919cc6593b840",
-  "notes": "Asks who you were talking to after a conversation, so people get named and show up under People."
+  "versionCode": 9,
+  "versionName": "0.3.7",
+  "apk": "omivoice-9.apk",
+  "sha256": "7a0da7d6d52299d9d2d7f1c4ea7a95786e145734ab99645e5e453545334a91fc",
+  "notes": "Commitments now know who said what: your phone's speaker labels (You, names) go to the server, so I owe and Owed to me are read correctly. Includes 0.3.6."
 }
