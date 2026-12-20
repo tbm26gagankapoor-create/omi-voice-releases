@@ -1,5 +1,5 @@
 # Native Voice builds
 
-Latest: **0.3.4** (build 6). Download [omivoice-6.apk](omivoice-6.apk) once; after that the app updates itself.
+Latest: **0.3.6** (build 8). Download [omivoice-8.apk](omivoice-8.apk) once; after that the app updates itself.
 
-Tasks tab label fix; accounts, follow-up and streaming replies from 0.3.3
+Asks who you were talking to after a conversation, so people get named and show up under People.

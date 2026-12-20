@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.4",
-  "apk": "omivoice-6.apk",
-  "sha256": "1fc947e05ab563f46755ce5cd85182d6166decee5d663bf5ad8aaf53170912b5",
-  "notes": "Tasks tab label fix; accounts, follow-up and streaming replies from 0.3.3"
+  "versionCode": 8,
+  "versionName": "0.3.6",
+  "apk": "omivoice-8.apk",
+  "sha256": "9513dc0333fd592a418f82dda76decb4450e610b557bff4d171919cc6593b840",
+  "notes": "Asks who you were talking to after a conversation, so people get named and show up under People."
 }
