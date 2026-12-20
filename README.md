@@ -1,5 +1,5 @@
 # Native Voice builds
 
-Latest: **0.3.2** (build 4). Download [omivoice-4.apk](omivoice-4.apk) once; after that the app updates itself.
+Latest: **0.3.3** (build 5). Download [omivoice-5.apk](omivoice-5.apk) once; after that the app updates itself.
 
-Native Voice: new name, Pill N icon and Native design (orb, waveform, composer, segmented nav)
+Accounts (sign in, devices, export, delete), streaming replies, Follow-up screen, live transcript, speaker and recap improvements
