@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.3.8",
-  "apk": "omivoice-10.apk",
-  "sha256": "2588491a498218d7a5ecff939eb4ecf5ac56e70972b848bb719325bc76dd3467",
-  "notes": "Say \"show me my laptop screen\" to open the My Mac view. Recaps are remade with the speaker's name after you name them."
+  "versionCode": 12,
+  "versionName": "0.3.9",
+  "apk": "omivoice-12.apk",
+  "sha256": "7d579fe96843d6156f20b408fb4e3cf923feff9627d4a5e1e8e2d3e70b0bf652",
+  "notes": "Hindi and Hinglish stay as spoken. Meetings are transcribed in whole sentences. New People screen, permission setup, live My Mac view, Voice ID from the pendant, and conversations come back after a reinstall."
 }
